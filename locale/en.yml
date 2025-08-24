@@ -1,0 +1,12 @@
+# English Translations for the Application
+
+welcome: "Welcome to the Referral System"
+buy_invite_code: "Buy Invite Code"
+signup: "Sign Up"
+store: "Store"
+referral_records: "Referral Records"
+invite_code: "Invite Code"
+invite_code_price: "Price of Invite Code"
+invite_code_max_number: "Maximum Number of Invite Codes"
+invite_code_expires: "Invite Code Expiration"
+invite_code_reward: "Reward for Invite Code"

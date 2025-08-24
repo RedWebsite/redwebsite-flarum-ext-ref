@@ -1,0 +1,11 @@
+<tests/phpunit.integration.xml>
+<phpunit>
+    <testsuites>
+        <testsuite name="Integration Tests">
+            <directory>./integration</directory>
+        </testsuite>
+    </testsuites>
+    <listeners>
+        <listener class="PHPUnit\Util\PHP\ErrorHandler"/>
+    </listeners>
+</phpunit>
